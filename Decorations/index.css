@@ -1,0 +1,139 @@
+.dropdown-menu {
+    top: 100% !important;
+    transform: translateY(0) !important;
+
+}
+
+.dropdown-item {
+    font-size: 20px;
+}
+
+.category-card {
+    background: #fff;
+    padding: 8px;
+}
+
+.category-card img {
+    width: 350px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.category-name {
+    margin-top: 8px;
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase
+}
+
+.pager-controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 22px;
+    user-select: none;
+}
+
+.pager-controls .arrow-btn,
+.pager-controls .page-btn {
+    border: 1px solid #474a4a;
+    padding: 6px 12px;
+    border-radius: 6px;
+    min-width: 44px;
+    text-align: center;
+    cursor: pointer;
+    color: black;
+}
+
+.pager-controls .arrow-btn {
+    opacity: 0.45;
+    cursor: allowed;
+    background-color: gray;
+    color: white;
+    font-size: 1.5em;
+    border-radius: 20%;
+}
+
+.pager-controls .page-btn.active {
+    background: #0d6efd;
+    color: #fff;
+    border-color: #0d6efd;
+}
+
+.gray {
+    background-color: gray;
+}
+
+
+@media (max-width: 767px) {
+    .category-card img {
+        height: 120px;
+    }
+
+    .pager-controls .arrow-btn,
+    .pager-controls .page-btn {
+        padding: 6px 8px;
+        min-width: 36px;
+    }
+}
+.reviews-wrapper {
+  position: relative;
+  width: 100%;
+  height: 350px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.review-card {
+  width: 600px;
+  background: #d2d3d4;
+  border-radius: 18px;
+  padding: 25px;
+  text-align: center;
+}
+
+.faded-card {
+  opacity: 0.30;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-10%); 
+  height: 200px;
+}
+
+.left-faded {
+  left: calc(50% - 600px); 
+}
+
+.right-faded {
+  left: calc(50%); 
+}
+
+.main-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* ✅ Perfect center */
+  z-index: 10; /* On top */
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Profile image pop-out */
+.profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 3px solid white;
+}
+
+.arrow {
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}

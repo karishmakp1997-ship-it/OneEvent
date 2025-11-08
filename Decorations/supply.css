@@ -1,0 +1,22 @@
+.pagination {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.pagination span {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  cursor: default;
+}
+
+.pagination .disabled {
+  background-color: #ccc;
+  color: white;
+}
+
+.pagination .active {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
